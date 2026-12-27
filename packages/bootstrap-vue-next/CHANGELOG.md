@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.5.2](https://github.com/bootstrap-vue-next/bootstrap-vue-next/compare/bootstrapvuenext-v1.5.1...bootstrapvuenext-v1.5.2) (2026-12-27)
+
+
+### Bug Fixes
+
+* **BFormTags:** check duplicates and limit for each added tag ([#3409](https://github.com/bootstrap-vue-next/bootstrap-vue-next/issues/3409)) ([6de9ffb](https://github.com/bootstrap-vue-next/bootstrap-vue-next/commit/6de9ffb95f7dd03e431e8c988644d65aa8fdde81))
+* **BFormTags:** hide invalid and duplicate feedback when its text is empty ([#3407](https://github.com/bootstrap-vue-next/bootstrap-vue-next/issues/3407)) ([d25d6f2](https://github.com/bootstrap-vue-next/bootstrap-vue-next/commit/d25d6f286b5e55c44d9db7a00445e25ea3352c33))
+
 ## [1.5.1](https://github.com/bootstrap-vue-next/bootstrap-vue-next/compare/bootstrapvuenext-v1.5.0...bootstrapvuenext-v1.5.1) (2026-12-19)
 
 
